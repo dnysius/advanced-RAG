@@ -1,0 +1,26 @@
+﻿Summary
+KPMG is aiming to build a skill discovery system: a user describes a task in plain language and the system returns the most suitable skills from a library of about 8,700. Their data source has been approved, but under the condition that only skill descriptions can be extracted, not the skills themselves. 
+The problem they want to solve
+KPMG is building a growing library of internal skills. Each skill has a description, the situations it is meant for, prerequisites and supporting notes. As the library grows, people struggle to find the right one. The result is skills that go unused, work that gets built twice, and skills chosen for tasks they do not fit. The team identifies two reasons simple search falls short. Users describe their needs in different words from the skill documentation, so keyword search misses matches. And many skills have similar descriptions but differ in intended use, prerequisites or limitations, so the closest match by wording is often not the right skill.
+What they plan to build
+A search system over the skill library that takes a natural-language task and returns a ranked list of relevant skills, each with a short explanation of why it fits and a reference to the skill's documentation. When no skill fits, it should say so. The team states that recommending an unsupported skill is a worse failure than giving no answer. The planned approach combines semantic and keyword search with re-ranking, enriches each skill with metadata, and splits multi-part requests so each part gets its own matches. The core experiment compares semantic, hybrid and re-ranked retrieval.
+The data they have
+* Source: an API that Vector has approved. 
+* Restriction: the data office allows extraction of skill descriptions only. Extracting the skill repositories themselves is not permitted.
+* What they built: a single summary file of about 8,700 skills, with descriptions, intended context and similar fields. They have kept no full skill files (no SKILL.md files).
+Problems with the data
+No evaluation set. Without queries paired with the correct skills, the team cannot run a baseline, compare retrieval methods or report results. KPMG has flagged it in Slack as the critical missing step.
+Overlapping skills. In a library of 8,700 skills, many will be near-duplicates. If each test query has only one "correct" skill, the evaluation will mark good answers as wrong and understate how well the system works. Similar skills need to be grouped so that any of them counts as correct.
+Testing no-answer cases. The team's most costly failure is a recommendation with no support, but every skill in the file is a valid answer for something. They need test queries where the correct response is known to be "no match."
+Task #1: Evaluating the RAG systems
+1. Map the library with UMAP. Embed each skill description and project the embeddings to two dimensions to see which areas of the library are dense and which are sparse. Tight clusters also show near-duplicate skills that should count as equally correct answers.
+2. Sample 500 to 600 skills. That is about 6 to 7% of the library, drawn from both dense and sparse regions of the map. A sample is more manageable than generating and checking queries for all 8,700 skills in one run.
+3. Generate task-style queries with an LLM. The LLM should not reuse key terms from the descriptions. Aim for about 60% single-skill queries, 20% multi-skill queries that combine two or three skills, and 20% no-answer queries, made by removing the target skills from the index.
+4. Measure the results. Use Recall@5, Recall@10, MRR and nDCG@10 for ranking quality, and an LLM check that each explanation is supported by the skill's description.
+Task #2: A closer look at a dense cluster
+The previous sample is spread across the whole map, so it will hold only a few skills from any one dense area. Those dense areas, where skills are closely related, are where retrieval is most likely to fail. As a next step, the team can study one such cluster in depth and test whether better descriptions fix the failures.
+1. Pick a dense cluster. Choose a tight group of closely related skills from the UMAP and load every skill in it.
+2. Build a test set for the cluster. Generate sample queries and expected answers from the cluster's skills.
+3. Run the retrieval methods. Run each RAG method on these queries and record the results.
+4. Find out why skills were missed. For each wrong answer, check why the system did not pick the right skill. A likely cause is a description that does not say clearly enough what the skill does or how it differs from its neighbors.
+5. Rewrite the descriptions and re-run. Update the weak descriptions, then run the same queries with the same methods again. The change in results shows how much better descriptions improve retrieval.
