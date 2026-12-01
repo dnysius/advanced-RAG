@@ -1,0 +1,3 @@
+# Large files that the notebooks regenerate
+skill-umap/
+outputs/skill_vectors.npy

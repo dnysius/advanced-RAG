@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Map our scraped skills.sh descriptions with Sentence Transformers and UMAP.
-# Install: python -m pip install -r requirements-skill-umap.txt
+# Install: python -m pip install -r requirements.txt
 # Run:     python build_skill_umap.py
 
 import html
@@ -15,14 +15,16 @@ from sentence_transformers import SentenceTransformer
 
 # 1. Point to our actual scraped JSON and choose where to save the results.
 # Team members can change INPUT_FILE to their own copy of the same file.
-INPUT_FILE = Path(
-    '/Users/jeho_mac/Documents/Codex/2026-11-10/'
-    'https-www-skills-sh-https-www/outputs/skill-descriptions-enriched/'
-    'rag-ready.pretty.json'
-)
+INPUT_FILE = Path(__file__).resolve().parent / 'rag-ready.jsonl'
 OUTPUT_DIR = Path(__file__).resolve().parent / 'skill-umap'
 OUTPUT_DIR.mkdir(exist_ok=True)
-skills = json.loads(INPUT_FILE.read_text(encoding='utf-8'))
+# Accept either a JSON array (.json) or one record per line (.jsonl).
+raw = INPUT_FILE.read_text(encoding='utf-8')
+skills = (
+    [json.loads(line) for line in raw.splitlines() if line.strip()]
+    if INPUT_FILE.suffix == '.jsonl'
+    else json.loads(raw)
+)
 print(f'Loaded {len(skills):,} skills.', flush=True)
 
 # 2. Turn each name and original description into a numerical meaning vector.
