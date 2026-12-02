@@ -32,7 +32,6 @@ Arm Store.tar.gz
 .env
 
 # Local working files kept out of the repository.
-materials/
 references/
 scripts/reference-repos.local
 .plans/

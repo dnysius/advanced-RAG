@@ -1,0 +1,1837 @@
+method,query_id,type,density,Recall@5,Recall@10,MRR,nDCG@10
+BM25,q000,single,dense,1.0,1.0,0.3333333333333333,0.5
+BM25,q001,single,sparse,1.0,1.0,1.0,1.0
+BM25,q002,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+BM25,q003,single,dense,1.0,1.0,1.0,1.0
+BM25,q004,single,dense,0.0,0.0,0.0,0.0
+BM25,q005,single,medium,1.0,1.0,1.0,1.0
+BM25,q006,single,dense,1.0,1.0,1.0,1.0
+BM25,q007,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q008,single,medium,1.0,1.0,1.0,1.0
+BM25,q009,single,dense,0.0,0.0,0.0,0.0
+BM25,q010,single,dense,1.0,1.0,1.0,1.0
+BM25,q011,single,sparse,1.0,1.0,1.0,1.0
+BM25,q012,single,medium,1.0,1.0,1.0,1.0
+BM25,q013,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q014,single,dense,1.0,1.0,1.0,1.0
+BM25,q015,single,medium,1.0,1.0,1.0,1.0
+BM25,q016,single,dense,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q017,single,dense,0.0,0.0,0.05263157894736842,0.0
+BM25,q018,single,dense,1.0,1.0,0.3333333333333333,0.5
+BM25,q019,single,sparse,1.0,1.0,1.0,1.0
+BM25,q020,single,sparse,0.0,0.0,0.05,0.0
+BM25,q021,single,sparse,1.0,1.0,0.25,0.43067655807339306
+BM25,q022,single,medium,0.0,1.0,0.1,0.2890648263178879
+BM25,q023,single,sparse,1.0,1.0,1.0,1.0
+BM25,q024,single,dense,1.0,1.0,0.2,0.38685280723454163
+BM25,q025,single,dense,1.0,1.0,1.0,1.0
+BM25,q026,single,sparse,0.0,0.0,0.0,0.0
+BM25,q027,single,sparse,0.0,0.0,0.0,0.0
+BM25,q028,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q029,single,dense,0.0,0.0,0.0,0.0
+BM25,q030,single,dense,0.0,1.0,0.125,0.31546487678572877
+BM25,q031,single,medium,0.0,0.0,0.0,0.0
+BM25,q032,single,dense,1.0,1.0,1.0,1.0
+BM25,q033,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q034,single,dense,0.0,0.0,0.0,0.0
+BM25,q035,single,sparse,1.0,1.0,1.0,1.0
+BM25,q036,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q037,single,medium,0.0,0.0,0.0,0.0
+BM25,q038,single,medium,1.0,1.0,1.0,1.0
+BM25,q039,single,dense,1.0,1.0,1.0,1.0
+BM25,q040,single,sparse,0.0,1.0,0.1111111111111111,0.3010299956639812
+BM25,q041,single,sparse,1.0,1.0,1.0,1.0
+BM25,q042,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q043,single,dense,0.0,0.0,0.03571428571428571,0.0
+BM25,q044,single,sparse,0.0,0.0,0.027777777777777776,0.0
+BM25,q045,single,dense,1.0,1.0,0.3333333333333333,0.5
+BM25,q046,single,dense,1.0,1.0,1.0,1.0
+BM25,q047,single,sparse,1.0,1.0,1.0,1.0
+BM25,q048,single,medium,1.0,1.0,1.0,1.0
+BM25,q049,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q050,single,dense,1.0,1.0,1.0,1.0
+BM25,q051,single,sparse,0.0,1.0,0.1,0.2890648263178879
+BM25,q052,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q053,single,medium,0.0,0.0,0.0,0.0
+BM25,q054,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q055,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q056,single,dense,0.0,0.0,0.034482758620689655,0.0
+BM25,q057,single,dense,1.0,1.0,1.0,1.0
+BM25,q058,single,dense,1.0,1.0,1.0,1.0
+BM25,q059,single,dense,1.0,1.0,1.0,1.0
+BM25,q060,single,medium,0.0,0.0,0.03571428571428571,0.0
+BM25,q061,single,sparse,1.0,1.0,1.0,1.0
+BM25,q062,single,sparse,1.0,1.0,1.0,1.0
+BM25,q063,single,dense,0.0,0.0,0.08333333333333333,0.0
+BM25,q064,single,sparse,1.0,1.0,1.0,1.0
+BM25,q065,single,sparse,0.0,0.0,0.0,0.0
+BM25,q066,single,dense,0.0,0.0,0.07692307692307693,0.0
+BM25,q067,single,medium,1.0,1.0,1.0,1.0
+BM25,q068,single,medium,1.0,1.0,1.0,1.0
+BM25,q069,single,dense,1.0,1.0,1.0,1.0
+BM25,q070,single,sparse,1.0,1.0,1.0,1.0
+BM25,q071,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q072,single,sparse,0.0,0.0,0.0,0.0
+BM25,q073,single,sparse,1.0,1.0,0.3333333333333333,0.5
+BM25,q074,single,medium,0.0,1.0,0.1,0.2890648263178879
+BM25,q075,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q076,single,sparse,1.0,1.0,1.0,1.0
+BM25,q077,single,sparse,0.0,0.0,0.0,0.0
+BM25,q078,single,medium,1.0,1.0,1.0,1.0
+BM25,q079,single,sparse,1.0,1.0,1.0,1.0
+BM25,q080,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q081,single,medium,0.0,0.0,0.0,0.0
+BM25,q082,single,dense,0.0,0.0,0.0,0.0
+BM25,q083,single,dense,0.0,0.0,0.0,0.0
+BM25,q084,single,dense,1.0,1.0,1.0,1.0
+BM25,q085,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q086,single,medium,0.0,0.0,0.02857142857142857,0.0
+BM25,q087,single,medium,1.0,1.0,1.0,1.0
+BM25,q088,single,medium,0.0,0.0,0.0,0.0
+BM25,q089,single,sparse,0.0,0.0,0.0,0.0
+BM25,q090,single,dense,0.0,0.0,0.07692307692307693,0.0
+BM25,q091,single,medium,0.0,0.0,0.0,0.0
+BM25,q092,single,medium,1.0,1.0,1.0,1.0
+BM25,q093,single,medium,0.0,0.0,0.0,0.0
+BM25,q094,single,medium,1.0,1.0,1.0,1.0
+BM25,q095,single,dense,1.0,1.0,1.0,1.0
+BM25,q096,single,sparse,1.0,1.0,1.0,1.0
+BM25,q097,single,dense,0.0,0.0,0.03125,0.0
+BM25,q098,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q099,single,medium,0.0,0.0,0.030303030303030304,0.0
+BM25,q100,single,sparse,0.0,0.0,0.0,0.0
+BM25,q101,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q102,single,dense,1.0,1.0,1.0,1.0
+BM25,q103,single,sparse,1.0,1.0,1.0,1.0
+BM25,q104,single,dense,1.0,1.0,1.0,1.0
+BM25,q105,single,medium,0.0,0.0,0.0,0.0
+BM25,q106,single,medium,0.0,0.0,0.02564102564102564,0.0
+BM25,q107,single,sparse,1.0,1.0,0.2,0.38685280723454163
+BM25,q108,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q109,single,sparse,0.0,0.0,0.0,0.0
+BM25,q110,single,sparse,0.0,0.0,0.0,0.0
+BM25,q111,single,sparse,0.0,0.0,0.02127659574468085,0.0
+BM25,q112,single,medium,1.0,1.0,1.0,1.0
+BM25,q113,single,medium,0.0,0.0,0.0,0.0
+BM25,q114,single,medium,1.0,1.0,1.0,1.0
+BM25,q115,single,dense,1.0,1.0,1.0,1.0
+BM25,q116,single,sparse,0.0,0.0,0.021739130434782608,0.0
+BM25,q117,single,sparse,1.0,1.0,1.0,1.0
+BM25,q118,single,dense,1.0,1.0,1.0,1.0
+BM25,q119,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q120,single,medium,0.0,0.0,0.0,0.0
+BM25,q121,single,sparse,0.0,0.0,0.0,0.0
+BM25,q122,single,dense,1.0,1.0,1.0,1.0
+BM25,q123,single,dense,1.0,1.0,1.0,1.0
+BM25,q124,single,sparse,1.0,1.0,1.0,1.0
+BM25,q125,single,medium,0.0,0.0,0.0,0.0
+BM25,q126,single,sparse,0.0,0.0,0.07142857142857142,0.0
+BM25,q127,single,sparse,0.0,0.0,0.07692307692307693,0.0
+BM25,q128,single,dense,0.0,0.0,0.0,0.0
+BM25,q129,single,sparse,1.0,1.0,0.25,0.43067655807339306
+BM25,q130,single,dense,0.0,0.0,0.0,0.0
+BM25,q131,single,dense,0.0,0.0,0.0,0.0
+BM25,q132,single,sparse,1.0,1.0,1.0,1.0
+BM25,q133,single,dense,0.0,0.0,0.0,0.0
+BM25,q134,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q135,single,dense,1.0,1.0,1.0,1.0
+BM25,q136,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q137,single,dense,1.0,1.0,0.2,0.38685280723454163
+BM25,q138,single,dense,1.0,1.0,1.0,1.0
+BM25,q139,single,medium,1.0,1.0,0.25,0.43067655807339306
+BM25,q140,single,dense,0.0,0.0,0.0,0.0
+BM25,q141,single,dense,1.0,1.0,1.0,1.0
+BM25,q142,single,sparse,0.0,0.0,0.0,0.0
+BM25,q143,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q144,single,medium,0.0,0.0,0.0,0.0
+BM25,q145,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q146,single,dense,1.0,1.0,1.0,1.0
+BM25,q147,single,dense,1.0,1.0,1.0,1.0
+BM25,q148,single,sparse,0.0,0.0,0.0,0.0
+BM25,q149,single,sparse,1.0,1.0,0.3333333333333333,0.5
+BM25,q150,single,medium,0.0,0.0,0.0,0.0
+BM25,q151,single,medium,1.0,1.0,0.2,0.38685280723454163
+BM25,q152,single,sparse,0.0,0.0,0.0,0.0
+BM25,q153,single,medium,1.0,1.0,1.0,1.0
+BM25,q154,single,dense,1.0,1.0,1.0,1.0
+BM25,q155,single,sparse,1.0,1.0,1.0,1.0
+BM25,q156,single,dense,1.0,1.0,1.0,1.0
+BM25,q157,single,medium,1.0,1.0,1.0,1.0
+BM25,q158,single,medium,1.0,1.0,1.0,1.0
+BM25,q159,single,dense,1.0,1.0,1.0,1.0
+BM25,q160,single,sparse,0.0,0.0,0.0,0.0
+BM25,q161,single,medium,0.0,0.0,0.043478260869565216,0.0
+BM25,q162,single,dense,1.0,1.0,0.25,0.43067655807339306
+BM25,q163,single,medium,0.0,0.0,0.0,0.0
+BM25,q164,single,medium,0.0,0.0,0.047619047619047616,0.0
+BM25,q165,single,sparse,0.0,0.0,0.0,0.0
+BM25,q166,single,medium,1.0,1.0,0.3333333333333333,0.5
+BM25,q167,single,medium,0.0,0.0,0.05555555555555555,0.0
+BM25,q168,single,medium,1.0,1.0,1.0,1.0
+BM25,q169,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+BM25,q170,single,sparse,1.0,1.0,0.3333333333333333,0.5
+BM25,q171,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q172,single,dense,1.0,1.0,1.0,1.0
+BM25,q173,single,sparse,1.0,1.0,1.0,1.0
+BM25,q174,single,dense,1.0,1.0,1.0,1.0
+BM25,q175,single,medium,1.0,1.0,1.0,1.0
+BM25,q176,single,dense,0.0,0.0,0.023255813953488372,0.0
+BM25,q177,single,medium,1.0,1.0,1.0,1.0
+BM25,q178,single,sparse,0.0,0.0,0.0,0.0
+BM25,q179,single,sparse,1.0,1.0,0.25,0.43067655807339306
+BM25,q180,single,sparse,1.0,1.0,1.0,1.0
+BM25,q181,single,medium,0.0,0.0,0.0,0.0
+BM25,q182,single,medium,1.0,1.0,1.0,1.0
+BM25,q183,single,sparse,0.0,0.0,0.0,0.0
+BM25,q184,single,medium,1.0,1.0,1.0,1.0
+BM25,q185,single,medium,1.0,1.0,0.3333333333333333,0.5
+BM25,q186,single,sparse,1.0,1.0,0.3333333333333333,0.5
+BM25,q187,single,sparse,1.0,1.0,1.0,1.0
+BM25,q188,single,dense,1.0,1.0,1.0,1.0
+BM25,q189,single,medium,1.0,1.0,1.0,1.0
+BM25,q190,single,sparse,0.0,0.0,0.0,0.0
+BM25,q191,single,medium,1.0,1.0,0.3333333333333333,0.5
+BM25,q192,single,sparse,0.0,0.0,0.0,0.0
+BM25,q193,single,medium,0.0,0.0,0.0,0.0
+BM25,q194,single,dense,1.0,1.0,1.0,1.0
+BM25,q195,single,sparse,1.0,1.0,1.0,1.0
+BM25,q196,single,sparse,1.0,1.0,1.0,1.0
+BM25,q197,single,dense,0.0,0.0,0.0,0.0
+BM25,q198,single,medium,1.0,1.0,1.0,1.0
+BM25,q199,single,medium,1.0,1.0,1.0,1.0
+BM25,q200,single,medium,1.0,1.0,1.0,1.0
+BM25,q201,single,medium,1.0,1.0,1.0,1.0
+BM25,q202,single,medium,0.0,0.0,0.0625,0.0
+BM25,q203,single,sparse,0.0,0.0,0.05555555555555555,0.0
+BM25,q204,single,sparse,0.0,0.0,0.0,0.0
+BM25,q205,single,sparse,0.0,0.0,0.0,0.0
+BM25,q206,single,sparse,0.0,0.0,0.04,0.0
+BM25,q207,single,dense,0.0,0.0,0.034482758620689655,0.0
+BM25,q208,single,medium,0.0,0.0,0.0,0.0
+BM25,q209,single,dense,0.0,0.0,0.0,0.0
+BM25,q210,single,medium,0.0,0.0,0.0,0.0
+BM25,q211,single,dense,1.0,1.0,1.0,1.0
+BM25,q212,single,sparse,0.0,0.0,0.0,0.0
+BM25,q213,single,dense,1.0,1.0,1.0,1.0
+BM25,q214,single,dense,0.0,0.0,0.0,0.0
+BM25,q215,single,sparse,1.0,1.0,0.2,0.38685280723454163
+BM25,q216,single,dense,1.0,1.0,1.0,1.0
+BM25,q217,single,medium,0.0,0.0,0.0,0.0
+BM25,q218,single,medium,0.0,1.0,0.1111111111111111,0.3010299956639812
+BM25,q219,single,sparse,0.0,0.0,0.0,0.0
+BM25,q220,single,medium,0.0,0.0,0.0,0.0
+BM25,q221,single,medium,1.0,1.0,1.0,1.0
+BM25,q222,single,medium,1.0,1.0,1.0,1.0
+BM25,q223,single,dense,1.0,1.0,1.0,1.0
+BM25,q224,single,medium,0.0,0.0,0.043478260869565216,0.0
+BM25,q225,single,sparse,0.0,0.0,0.0,0.0
+BM25,q226,single,sparse,0.0,0.0,0.02631578947368421,0.0
+BM25,q227,single,dense,0.0,0.0,0.0,0.0
+BM25,q228,single,sparse,0.0,0.0,0.045454545454545456,0.0
+BM25,q229,single,medium,1.0,1.0,1.0,1.0
+BM25,q230,single,sparse,1.0,1.0,1.0,1.0
+BM25,q231,single,medium,0.0,0.0,0.0,0.0
+BM25,q232,single,sparse,1.0,1.0,1.0,1.0
+BM25,q233,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q234,single,sparse,0.0,0.0,0.0,0.0
+BM25,q235,single,dense,1.0,1.0,1.0,1.0
+BM25,q236,single,dense,1.0,1.0,1.0,1.0
+BM25,q237,single,medium,1.0,1.0,1.0,1.0
+BM25,q238,single,sparse,1.0,1.0,1.0,1.0
+BM25,q239,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+BM25,q240,single,dense,0.0,0.0,0.0,0.0
+BM25,q241,single,dense,1.0,1.0,1.0,1.0
+BM25,q242,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q243,single,dense,1.0,1.0,0.3333333333333333,0.5
+BM25,q244,single,dense,0.0,0.0,0.0,0.0
+BM25,q245,single,sparse,0.0,1.0,0.1,0.2890648263178879
+BM25,q246,single,dense,0.0,0.0,0.0,0.0
+BM25,q247,single,dense,1.0,1.0,1.0,1.0
+BM25,q248,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q249,single,medium,1.0,1.0,0.3333333333333333,0.5
+BM25,q250,single,dense,0.0,0.0,0.0,0.0
+BM25,q251,single,medium,1.0,1.0,1.0,1.0
+BM25,q252,single,medium,0.0,0.0,0.0,0.0
+BM25,q253,single,medium,1.0,1.0,1.0,1.0
+BM25,q254,single,sparse,1.0,1.0,0.25,0.43067655807339306
+BM25,q255,single,dense,0.0,0.0,0.0,0.0
+BM25,q256,single,medium,1.0,1.0,1.0,1.0
+BM25,q257,single,sparse,0.0,0.0,0.0,0.0
+BM25,q258,single,medium,0.0,0.0,0.02564102564102564,0.0
+BM25,q259,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q260,single,dense,1.0,1.0,1.0,1.0
+BM25,q261,single,medium,1.0,1.0,1.0,1.0
+BM25,q262,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q263,single,medium,1.0,1.0,1.0,1.0
+BM25,q264,single,dense,0.0,0.0,0.0,0.0
+BM25,q265,single,dense,1.0,1.0,1.0,1.0
+BM25,q266,single,medium,1.0,1.0,1.0,1.0
+BM25,q267,single,sparse,0.0,0.0,0.07692307692307693,0.0
+BM25,q268,single,sparse,0.0,0.0,0.058823529411764705,0.0
+BM25,q269,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q270,single,dense,0.0,0.0,0.05,0.0
+BM25,q271,single,sparse,1.0,1.0,1.0,1.0
+BM25,q272,single,sparse,1.0,1.0,1.0,1.0
+BM25,q273,single,dense,1.0,1.0,0.25,0.43067655807339306
+BM25,q274,single,sparse,0.0,0.0,0.09090909090909091,0.0
+BM25,q275,single,sparse,0.0,0.0,0.0,0.0
+BM25,q276,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q277,single,sparse,0.0,0.0,0.0,0.0
+BM25,q278,single,medium,0.0,0.0,0.0,0.0
+BM25,q279,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q280,single,dense,0.0,0.0,0.0,0.0
+BM25,q281,single,sparse,1.0,1.0,1.0,1.0
+BM25,q282,single,medium,0.0,0.0,0.0,0.0
+BM25,q283,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q284,single,medium,1.0,1.0,1.0,1.0
+BM25,q285,single,dense,1.0,1.0,1.0,1.0
+BM25,q286,single,dense,0.0,0.0,0.037037037037037035,0.0
+BM25,q287,single,medium,1.0,1.0,1.0,1.0
+BM25,q288,single,sparse,1.0,1.0,1.0,1.0
+BM25,q289,single,dense,1.0,1.0,1.0,1.0
+BM25,q290,single,sparse,0.0,0.0,0.0,0.0
+BM25,q291,single,medium,1.0,1.0,1.0,1.0
+BM25,q292,single,dense,1.0,1.0,1.0,1.0
+BM25,q293,single,sparse,1.0,1.0,1.0,1.0
+BM25,q294,single,sparse,1.0,1.0,1.0,1.0
+BM25,q295,single,sparse,0.0,0.0,0.0,0.0
+BM25,q296,single,dense,0.0,0.0,0.0,0.0
+BM25,q297,single,medium,1.0,1.0,1.0,1.0
+BM25,q298,single,medium,1.0,1.0,1.0,1.0
+BM25,q299,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q300,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q301,single,dense,0.0,0.0,0.05,0.0
+BM25,q302,single,sparse,1.0,1.0,1.0,1.0
+BM25,q303,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q304,single,sparse,1.0,1.0,1.0,1.0
+BM25,q305,single,medium,1.0,1.0,1.0,1.0
+BM25,q306,single,dense,1.0,1.0,1.0,1.0
+BM25,q307,single,medium,1.0,1.0,1.0,1.0
+BM25,q308,single,dense,1.0,1.0,1.0,1.0
+BM25,q309,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q310,single,sparse,1.0,1.0,0.5,0.6309297535714575
+BM25,q311,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q312,single,medium,0.0,0.0,0.0,0.0
+BM25,q313,single,sparse,1.0,1.0,1.0,1.0
+BM25,q314,single,sparse,1.0,1.0,0.25,0.43067655807339306
+BM25,q315,single,medium,1.0,1.0,1.0,1.0
+BM25,q316,single,medium,0.0,0.0,0.0,0.0
+BM25,q317,single,medium,1.0,1.0,0.3333333333333333,0.5
+BM25,q318,single,medium,0.0,0.0,0.0,0.0
+BM25,q319,single,sparse,0.0,0.0,0.0,0.0
+BM25,q320,single,dense,1.0,1.0,0.5,0.6309297535714575
+BM25,q321,single,medium,1.0,1.0,1.0,1.0
+BM25,q322,single,dense,1.0,1.0,0.3333333333333333,0.5
+BM25,q323,single,dense,1.0,1.0,1.0,1.0
+BM25,q324,single,medium,0.0,0.0,0.07142857142857142,0.0
+BM25,q325,single,medium,1.0,1.0,1.0,1.0
+BM25,q326,single,sparse,1.0,1.0,0.3333333333333333,0.5
+BM25,q327,single,dense,1.0,1.0,1.0,1.0
+BM25,q328,single,dense,1.0,1.0,1.0,1.0
+BM25,q329,single,medium,0.0,0.0,0.0,0.0
+BM25,q330,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q331,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q332,single,sparse,0.0,1.0,0.1111111111111111,0.3010299956639812
+BM25,q333,single,medium,0.0,1.0,0.1,0.2890648263178879
+BM25,q334,multi,dense,0.0,0.0,0.041666666666666664,0.0
+BM25,q335,single,medium,1.0,1.0,1.0,1.0
+BM25,q336,single,sparse,1.0,1.0,1.0,1.0
+BM25,q337,single,sparse,1.0,1.0,1.0,1.0
+BM25,q338,single,sparse,1.0,1.0,1.0,1.0
+BM25,q339,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q340,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q341,single,medium,1.0,1.0,1.0,1.0
+BM25,q342,multi,dense,0.0,0.0,0.0,0.0
+BM25,q343,single,sparse,1.0,1.0,1.0,1.0
+BM25,q344,single,sparse,0.0,0.0,0.07692307692307693,0.0
+BM25,q345,single,sparse,1.0,1.0,1.0,1.0
+BM25,q346,single,medium,0.0,0.0,0.0,0.0
+BM25,q347,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q348,single,sparse,1.0,1.0,1.0,1.0
+BM25,q349,multi,dense,0.5,0.5,0.3333333333333333,0.3065735963827292
+BM25,q350,single,sparse,0.0,0.0,0.0,0.0
+BM25,q351,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+BM25,q352,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q353,single,medium,0.0,0.0,0.0,0.0
+BM25,q354,single,sparse,0.0,0.0,0.0,0.0
+BM25,q355,multi,dense,0.5,0.5,1.0,0.6131471927654584
+BM25,q356,single,medium,1.0,1.0,0.5,0.6309297535714575
+BM25,q357,multi,medium,0.0,0.0,0.09090909090909091,0.0
+BM25,q358,multi,medium,0.5,0.5,1.0,0.6131471927654584
+BM25,q359,single,sparse,1.0,1.0,0.2,0.38685280723454163
+BM25,q360,multi,dense,1.0,1.0,1.0,0.9197207891481876
+BM25,q361,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+BM25,q362,multi,medium,0.5,0.5,1.0,0.6131471927654584
+BM25,q363,multi,medium,0.0,0.0,0.0,0.0
+BM25,q364,multi,medium,0.0,0.3333333333333333,0.1,0.13565197343244778
+BM25,q365,multi,sparse,0.5,1.0,1.0,0.8315546295836225
+BM25,q366,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+BM25,q367,multi,sparse,0.0,0.0,0.02564102564102564,0.0
+BM25,q368,multi,sparse,0.0,0.3333333333333333,0.125,0.1480409554829326
+BM25,q369,multi,sparse,0.5,0.5,0.25,0.2640681225725909
+BM25,q370,multi,medium,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+BM25,q371,multi,dense,1.0,1.0,1.0,0.9197207891481876
+BM25,q372,multi,sparse,0.5,1.0,0.25,0.45749452618986164
+BM25,q373,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q374,multi,medium,0.5,0.5,1.0,0.6131471927654584
+BM25,q375,multi,dense,1.0,1.0,1.0,1.0
+BM25,q376,multi,medium,0.5,0.5,0.5,0.38685280723454163
+BM25,q377,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q378,multi,sparse,0.0,0.0,0.0,0.0
+BM25,q379,multi,medium,0.0,0.0,0.0,0.0
+BM25,q380,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q381,multi,sparse,0.3333333333333333,0.6666666666666666,1.0,0.617319681505689
+BM25,q382,multi,medium,0.5,0.5,0.5,0.38685280723454163
+BM25,q383,multi,sparse,1.0,1.0,1.0,1.0
+BM25,q384,multi,sparse,0.0,0.0,0.0625,0.0
+BM25,q385,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+BM25,q386,multi,sparse,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+BM25,q387,multi,sparse,0.0,0.0,0.020833333333333332,0.0
+BM25,q388,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q389,multi,dense,1.0,1.0,1.0,1.0
+BM25,q390,multi,sparse,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+BM25,q391,multi,sparse,0.3333333333333333,0.3333333333333333,0.2,0.18154179253735267
+BM25,q392,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+BM25,q393,multi,medium,1.0,1.0,1.0,0.8772153153380493
+BM25,q394,multi,medium,0.0,0.0,0.058823529411764705,0.0
+BM25,q395,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q396,multi,sparse,0.0,0.0,0.038461538461538464,0.0
+BM25,q397,multi,medium,0.5,1.0,0.25,0.48247555939075504
+BM25,q398,multi,medium,0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+BM25,q399,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+BM25,q400,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+BM25,q401,multi,sparse,0.0,0.0,0.0,0.0
+BM25,q402,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+BM25,q403,multi,sparse,0.0,0.0,0.0,0.0
+BM25,q404,multi,medium,0.5,0.5,1.0,0.6131471927654584
+BM25,q405,multi,dense,0.5,0.5,0.5,0.38685280723454163
+BM25,q406,multi,dense,1.0,1.0,1.0,0.8503449055347546
+BM25,q407,multi,sparse,0.3333333333333333,0.6666666666666666,0.2,0.3379680345449381
+BM25,q408,multi,medium,0.0,0.0,0.0,0.0
+BM25,q409,multi,medium,0.5,0.5,0.25,0.2640681225725909
+BM25,q410,multi,medium,0.3333333333333333,0.6666666666666666,0.5,0.4525081529734507
+BM25,q411,multi,sparse,0.0,0.0,0.05263157894736842,0.0
+BM25,q412,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+BM25,q413,multi,medium,0.5,0.5,1.0,0.6131471927654584
+BM25,q414,multi,dense,0.5,0.5,0.5,0.38685280723454163
+BM25,q415,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q416,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q417,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q418,multi,dense,0.0,0.0,0.0,0.0
+BM25,q419,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q420,multi,sparse,0.5,1.0,1.0,0.7903864795495061
+BM25,q421,multi,dense,0.6666666666666666,1.0,1.0,0.8451850618939637
+BM25,q422,multi,sparse,0.0,0.0,0.05,0.0
+BM25,q423,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q424,multi,dense,0.5,0.5,1.0,0.6131471927654584
+BM25,q425,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+BM25,q426,multi,medium,0.5,1.0,1.0,0.8315546295836225
+BM25,q427,multi,medium,0.5,0.5,0.25,0.2640681225725909
+BM25,q428,multi,dense,0.0,0.5,0.125,0.19342640361727081
+BM25,q429,multi,medium,0.5,1.0,0.3333333333333333,0.5
+BM25,q430,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q431,multi,dense,1.0,1.0,1.0,0.9197207891481876
+BM25,q432,multi,dense,0.5,0.5,1.0,0.6131471927654584
+BM25,q433,multi,dense,0.0,0.0,0.09090909090909091,0.0
+BM25,q434,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q435,multi,dense,0.5,0.5,1.0,0.6131471927654584
+BM25,q436,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+BM25,q437,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+BM25,q438,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q439,multi,sparse,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+BM25,q440,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q441,multi,dense,0.0,0.0,0.04,0.0
+BM25,q442,multi,medium,0.6666666666666666,0.6666666666666666,1.0,0.6508205185601091
+BM25,q443,multi,sparse,0.0,0.0,0.0,0.0
+BM25,q444,multi,medium,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+BM25,q445,multi,sparse,0.6666666666666666,0.6666666666666666,0.5,0.4776237035032179
+BM25,q446,multi,dense,0.5,0.5,1.0,0.6131471927654584
+BM25,q447,multi,sparse,0.3333333333333333,0.3333333333333333,0.25,0.20210734650054757
+BM25,q449,multi,sparse,0.5,1.0,1.0,0.8315546295836225
+BM25,q450,multi,sparse,0.0,0.0,0.09090909090909091,0.0
+BM25,q451,multi,medium,0.0,0.0,0.058823529411764705,0.0
+BM25,q452,multi,medium,0.0,0.0,0.02857142857142857,0.0
+BM25,q453,multi,medium,0.3333333333333333,0.6666666666666666,1.0,0.6257049680303419
+BM25,q454,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+BM25,q455,multi,medium,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.370291336443826
+BM25,q456,multi,medium,0.3333333333333333,0.6666666666666666,1.0,0.617319681505689
+BM25,q457,multi,medium,0.5,0.5,1.0,0.6131471927654584
+BM25,q459,multi,medium,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.4367467095119258
+BM25,q460,multi,sparse,0.0,0.3333333333333333,0.1111111111111111,0.14126697285982898
+Dense,q000,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q001,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Dense,q002,single,sparse,1.0,1.0,1.0,1.0
+Dense,q003,single,dense,1.0,1.0,1.0,1.0
+Dense,q004,single,dense,0.0,0.0,0.058823529411764705,0.0
+Dense,q005,single,medium,1.0,1.0,1.0,1.0
+Dense,q006,single,dense,1.0,1.0,1.0,1.0
+Dense,q007,single,sparse,0.0,0.0,0.0,0.0
+Dense,q008,single,medium,1.0,1.0,0.25,0.43067655807339306
+Dense,q009,single,dense,0.0,0.0,0.0,0.0
+Dense,q010,single,dense,1.0,1.0,1.0,1.0
+Dense,q011,single,sparse,1.0,1.0,1.0,1.0
+Dense,q012,single,medium,1.0,1.0,1.0,1.0
+Dense,q013,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Dense,q014,single,dense,1.0,1.0,1.0,1.0
+Dense,q015,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q016,single,dense,0.0,0.0,0.0,0.0
+Dense,q017,single,dense,0.0,0.0,0.0,0.0
+Dense,q018,single,dense,0.0,0.0,0.07142857142857142,0.0
+Dense,q019,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q020,single,sparse,0.0,0.0,0.02631578947368421,0.0
+Dense,q021,single,sparse,0.0,0.0,0.037037037037037035,0.0
+Dense,q022,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q023,single,sparse,1.0,1.0,1.0,1.0
+Dense,q024,single,dense,1.0,1.0,1.0,1.0
+Dense,q025,single,dense,1.0,1.0,1.0,1.0
+Dense,q026,single,sparse,0.0,0.0,0.05555555555555555,0.0
+Dense,q027,single,sparse,0.0,0.0,0.0,0.0
+Dense,q028,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q029,single,dense,0.0,0.0,0.0,0.0
+Dense,q030,single,dense,0.0,0.0,0.08333333333333333,0.0
+Dense,q031,single,medium,0.0,0.0,0.0,0.0
+Dense,q032,single,dense,1.0,1.0,1.0,1.0
+Dense,q033,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q034,single,dense,0.0,0.0,0.0,0.0
+Dense,q035,single,sparse,1.0,1.0,1.0,1.0
+Dense,q036,single,sparse,1.0,1.0,1.0,1.0
+Dense,q037,single,medium,1.0,1.0,1.0,1.0
+Dense,q038,single,medium,1.0,1.0,1.0,1.0
+Dense,q039,single,dense,1.0,1.0,1.0,1.0
+Dense,q040,single,sparse,0.0,0.0,0.0,0.0
+Dense,q041,single,sparse,0.0,0.0,0.0,0.0
+Dense,q042,single,dense,1.0,1.0,1.0,1.0
+Dense,q043,single,dense,0.0,0.0,0.0,0.0
+Dense,q044,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q045,single,dense,1.0,1.0,1.0,1.0
+Dense,q046,single,dense,1.0,1.0,1.0,1.0
+Dense,q047,single,sparse,1.0,1.0,1.0,1.0
+Dense,q048,single,medium,1.0,1.0,1.0,1.0
+Dense,q049,single,medium,0.0,1.0,0.14285714285714285,0.3333333333333333
+Dense,q050,single,dense,1.0,1.0,1.0,1.0
+Dense,q051,single,sparse,0.0,0.0,0.0,0.0
+Dense,q052,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+Dense,q053,single,medium,0.0,0.0,0.0,0.0
+Dense,q054,single,medium,0.0,0.0,0.02631578947368421,0.0
+Dense,q055,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q056,single,dense,0.0,1.0,0.1111111111111111,0.3010299956639812
+Dense,q057,single,dense,1.0,1.0,1.0,1.0
+Dense,q058,single,dense,0.0,0.0,0.0,0.0
+Dense,q059,single,dense,1.0,1.0,1.0,1.0
+Dense,q060,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q061,single,sparse,1.0,1.0,1.0,1.0
+Dense,q062,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Dense,q063,single,dense,0.0,0.0,0.0,0.0
+Dense,q064,single,sparse,1.0,1.0,1.0,1.0
+Dense,q065,single,sparse,0.0,0.0,0.0,0.0
+Dense,q066,single,dense,1.0,1.0,0.3333333333333333,0.5
+Dense,q067,single,medium,1.0,1.0,0.2,0.38685280723454163
+Dense,q068,single,medium,1.0,1.0,1.0,1.0
+Dense,q069,single,dense,1.0,1.0,1.0,1.0
+Dense,q070,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q071,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q072,single,sparse,0.0,0.0,0.0,0.0
+Dense,q073,single,sparse,0.0,0.0,0.06666666666666667,0.0
+Dense,q074,single,medium,1.0,1.0,1.0,1.0
+Dense,q075,single,medium,1.0,1.0,1.0,1.0
+Dense,q076,single,sparse,0.0,0.0,0.09090909090909091,0.0
+Dense,q077,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q078,single,medium,1.0,1.0,1.0,1.0
+Dense,q079,single,sparse,1.0,1.0,1.0,1.0
+Dense,q080,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Dense,q081,single,medium,0.0,0.0,0.0,0.0
+Dense,q082,single,dense,1.0,1.0,1.0,1.0
+Dense,q083,single,dense,0.0,0.0,0.038461538461538464,0.0
+Dense,q084,single,dense,1.0,1.0,1.0,1.0
+Dense,q085,single,medium,0.0,1.0,0.125,0.31546487678572877
+Dense,q086,single,medium,0.0,0.0,0.0,0.0
+Dense,q087,single,medium,1.0,1.0,1.0,1.0
+Dense,q088,single,medium,0.0,0.0,0.0,0.0
+Dense,q089,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Dense,q090,single,dense,0.0,0.0,0.0,0.0
+Dense,q091,single,medium,0.0,0.0,0.0,0.0
+Dense,q092,single,medium,1.0,1.0,1.0,1.0
+Dense,q093,single,medium,0.0,0.0,0.0625,0.0
+Dense,q094,single,medium,0.0,0.0,0.03125,0.0
+Dense,q095,single,dense,1.0,1.0,1.0,1.0
+Dense,q096,single,sparse,0.0,0.0,0.047619047619047616,0.0
+Dense,q097,single,dense,1.0,1.0,0.3333333333333333,0.5
+Dense,q098,single,dense,0.0,1.0,0.14285714285714285,0.3333333333333333
+Dense,q099,single,medium,0.0,0.0,0.03125,0.0
+Dense,q100,single,sparse,0.0,0.0,0.0,0.0
+Dense,q101,single,medium,0.0,1.0,0.1111111111111111,0.3010299956639812
+Dense,q102,single,dense,1.0,1.0,1.0,1.0
+Dense,q103,single,sparse,1.0,1.0,1.0,1.0
+Dense,q104,single,dense,1.0,1.0,1.0,1.0
+Dense,q105,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q106,single,medium,1.0,1.0,1.0,1.0
+Dense,q107,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q108,single,dense,1.0,1.0,1.0,1.0
+Dense,q109,single,sparse,0.0,0.0,0.0,0.0
+Dense,q110,single,sparse,0.0,0.0,0.05,0.0
+Dense,q111,single,sparse,0.0,0.0,0.0,0.0
+Dense,q112,single,medium,1.0,1.0,0.25,0.43067655807339306
+Dense,q113,single,medium,0.0,0.0,0.021739130434782608,0.0
+Dense,q114,single,medium,1.0,1.0,1.0,1.0
+Dense,q115,single,dense,1.0,1.0,0.3333333333333333,0.5
+Dense,q116,single,sparse,0.0,0.0,0.09090909090909091,0.0
+Dense,q117,single,sparse,1.0,1.0,1.0,1.0
+Dense,q118,single,dense,1.0,1.0,1.0,1.0
+Dense,q119,single,dense,0.0,0.0,0.0,0.0
+Dense,q120,single,medium,0.0,0.0,0.0,0.0
+Dense,q121,single,sparse,0.0,0.0,0.0,0.0
+Dense,q122,single,dense,1.0,1.0,1.0,1.0
+Dense,q123,single,dense,1.0,1.0,1.0,1.0
+Dense,q124,single,sparse,0.0,0.0,0.05555555555555555,0.0
+Dense,q125,single,medium,0.0,0.0,0.0,0.0
+Dense,q126,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q127,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q128,single,dense,0.0,0.0,0.0,0.0
+Dense,q129,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+Dense,q130,single,dense,0.0,0.0,0.0,0.0
+Dense,q131,single,dense,0.0,0.0,0.0,0.0
+Dense,q132,single,sparse,1.0,1.0,1.0,1.0
+Dense,q133,single,dense,0.0,0.0,0.0,0.0
+Dense,q134,single,dense,1.0,1.0,0.25,0.43067655807339306
+Dense,q135,single,dense,1.0,1.0,0.25,0.43067655807339306
+Dense,q136,single,medium,1.0,1.0,1.0,1.0
+Dense,q137,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q138,single,dense,1.0,1.0,1.0,1.0
+Dense,q139,single,medium,1.0,1.0,0.25,0.43067655807339306
+Dense,q140,single,dense,0.0,0.0,0.0,0.0
+Dense,q141,single,dense,1.0,1.0,1.0,1.0
+Dense,q142,single,sparse,0.0,0.0,0.0,0.0
+Dense,q143,single,dense,1.0,1.0,0.3333333333333333,0.5
+Dense,q144,single,medium,0.0,0.0,0.058823529411764705,0.0
+Dense,q145,single,sparse,0.0,0.0,0.0,0.0
+Dense,q146,single,dense,1.0,1.0,1.0,1.0
+Dense,q147,single,dense,1.0,1.0,1.0,1.0
+Dense,q148,single,sparse,0.0,0.0,0.0,0.0
+Dense,q149,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q150,single,medium,1.0,1.0,0.2,0.38685280723454163
+Dense,q151,single,medium,0.0,0.0,0.08333333333333333,0.0
+Dense,q152,single,sparse,1.0,1.0,1.0,1.0
+Dense,q153,single,medium,1.0,1.0,1.0,1.0
+Dense,q154,single,dense,1.0,1.0,1.0,1.0
+Dense,q155,single,sparse,1.0,1.0,1.0,1.0
+Dense,q156,single,dense,1.0,1.0,1.0,1.0
+Dense,q157,single,medium,1.0,1.0,1.0,1.0
+Dense,q158,single,medium,0.0,0.0,0.03333333333333333,0.0
+Dense,q159,single,dense,1.0,1.0,1.0,1.0
+Dense,q160,single,sparse,0.0,0.0,0.0,0.0
+Dense,q161,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q162,single,dense,1.0,1.0,0.25,0.43067655807339306
+Dense,q163,single,medium,0.0,0.0,0.0625,0.0
+Dense,q164,single,medium,0.0,0.0,0.0,0.0
+Dense,q165,single,sparse,0.0,0.0,0.045454545454545456,0.0
+Dense,q166,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q167,single,medium,1.0,1.0,1.0,1.0
+Dense,q168,single,medium,1.0,1.0,1.0,1.0
+Dense,q169,single,sparse,1.0,1.0,1.0,1.0
+Dense,q170,single,sparse,1.0,1.0,1.0,1.0
+Dense,q171,single,dense,1.0,1.0,1.0,1.0
+Dense,q172,single,dense,1.0,1.0,1.0,1.0
+Dense,q173,single,sparse,1.0,1.0,1.0,1.0
+Dense,q174,single,dense,1.0,1.0,1.0,1.0
+Dense,q175,single,medium,1.0,1.0,1.0,1.0
+Dense,q176,single,dense,1.0,1.0,0.2,0.38685280723454163
+Dense,q177,single,medium,1.0,1.0,1.0,1.0
+Dense,q178,single,sparse,0.0,0.0,0.0,0.0
+Dense,q179,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+Dense,q180,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q181,single,medium,0.0,0.0,0.0,0.0
+Dense,q182,single,medium,0.0,1.0,0.125,0.31546487678572877
+Dense,q183,single,sparse,0.0,0.0,0.0,0.0
+Dense,q184,single,medium,0.0,1.0,0.125,0.31546487678572877
+Dense,q185,single,medium,1.0,1.0,1.0,1.0
+Dense,q186,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Dense,q187,single,sparse,0.0,0.0,0.0,0.0
+Dense,q188,single,dense,1.0,1.0,1.0,1.0
+Dense,q189,single,medium,1.0,1.0,1.0,1.0
+Dense,q190,single,sparse,0.0,0.0,0.0,0.0
+Dense,q191,single,medium,0.0,0.0,0.07142857142857142,0.0
+Dense,q192,single,sparse,0.0,0.0,0.0,0.0
+Dense,q193,single,medium,0.0,0.0,0.0,0.0
+Dense,q194,single,dense,1.0,1.0,1.0,1.0
+Dense,q195,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q196,single,sparse,1.0,1.0,1.0,1.0
+Dense,q197,single,dense,0.0,0.0,0.0,0.0
+Dense,q198,single,medium,0.0,0.0,0.05,0.0
+Dense,q199,single,medium,1.0,1.0,1.0,1.0
+Dense,q200,single,medium,0.0,0.0,0.047619047619047616,0.0
+Dense,q201,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q202,single,medium,1.0,1.0,1.0,1.0
+Dense,q203,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Dense,q204,single,sparse,0.0,0.0,0.0,0.0
+Dense,q205,single,sparse,0.0,0.0,0.0,0.0
+Dense,q206,single,sparse,1.0,1.0,1.0,1.0
+Dense,q207,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q208,single,medium,0.0,0.0,0.020833333333333332,0.0
+Dense,q209,single,dense,0.0,0.0,0.05,0.0
+Dense,q210,single,medium,0.0,0.0,0.0,0.0
+Dense,q211,single,dense,1.0,1.0,1.0,1.0
+Dense,q212,single,sparse,0.0,0.0,0.0,0.0
+Dense,q213,single,dense,1.0,1.0,1.0,1.0
+Dense,q214,single,dense,0.0,0.0,0.0,0.0
+Dense,q215,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q216,single,dense,0.0,0.0,0.07692307692307693,0.0
+Dense,q217,single,medium,0.0,0.0,0.0,0.0
+Dense,q218,single,medium,1.0,1.0,0.2,0.38685280723454163
+Dense,q219,single,sparse,0.0,0.0,0.0,0.0
+Dense,q220,single,medium,0.0,0.0,0.030303030303030304,0.0
+Dense,q221,single,medium,0.0,0.0,0.0,0.0
+Dense,q222,single,medium,1.0,1.0,1.0,1.0
+Dense,q223,single,dense,1.0,1.0,1.0,1.0
+Dense,q224,single,medium,0.0,0.0,0.03571428571428571,0.0
+Dense,q225,single,sparse,0.0,0.0,0.0,0.0
+Dense,q226,single,sparse,0.0,0.0,0.0,0.0
+Dense,q227,single,dense,0.0,0.0,0.09090909090909091,0.0
+Dense,q228,single,sparse,0.0,0.0,0.0,0.0
+Dense,q229,single,medium,1.0,1.0,1.0,1.0
+Dense,q230,single,sparse,1.0,1.0,1.0,1.0
+Dense,q231,single,medium,1.0,1.0,1.0,1.0
+Dense,q232,single,sparse,1.0,1.0,1.0,1.0
+Dense,q233,single,medium,1.0,1.0,1.0,1.0
+Dense,q234,single,sparse,0.0,0.0,0.0,0.0
+Dense,q235,single,dense,1.0,1.0,1.0,1.0
+Dense,q236,single,dense,1.0,1.0,1.0,1.0
+Dense,q237,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q238,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Dense,q239,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q240,single,dense,0.0,0.0,0.0,0.0
+Dense,q241,single,dense,0.0,0.0,0.0,0.0
+Dense,q242,single,dense,1.0,1.0,1.0,1.0
+Dense,q243,single,dense,0.0,0.0,0.09090909090909091,0.0
+Dense,q244,single,dense,0.0,0.0,0.0,0.0
+Dense,q245,single,sparse,0.0,0.0,0.07692307692307693,0.0
+Dense,q246,single,dense,1.0,1.0,1.0,1.0
+Dense,q247,single,dense,1.0,1.0,1.0,1.0
+Dense,q248,single,medium,1.0,1.0,1.0,1.0
+Dense,q249,single,medium,1.0,1.0,0.25,0.43067655807339306
+Dense,q250,single,dense,0.0,1.0,0.1111111111111111,0.3010299956639812
+Dense,q251,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q252,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q253,single,medium,1.0,1.0,1.0,1.0
+Dense,q254,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Dense,q255,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q256,single,medium,1.0,1.0,1.0,1.0
+Dense,q257,single,sparse,0.0,0.0,0.0,0.0
+Dense,q258,single,medium,0.0,0.0,0.0,0.0
+Dense,q259,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q260,single,dense,1.0,1.0,1.0,1.0
+Dense,q261,single,medium,1.0,1.0,1.0,1.0
+Dense,q262,single,medium,1.0,1.0,1.0,1.0
+Dense,q263,single,medium,0.0,0.0,0.0,0.0
+Dense,q264,single,dense,0.0,0.0,0.0,0.0
+Dense,q265,single,dense,1.0,1.0,1.0,1.0
+Dense,q266,single,medium,1.0,1.0,1.0,1.0
+Dense,q267,single,sparse,1.0,1.0,1.0,1.0
+Dense,q268,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Dense,q269,single,dense,1.0,1.0,1.0,1.0
+Dense,q270,single,dense,0.0,0.0,0.08333333333333333,0.0
+Dense,q271,single,sparse,0.0,0.0,0.0,0.0
+Dense,q272,single,sparse,1.0,1.0,1.0,1.0
+Dense,q273,single,dense,0.0,0.0,0.0,0.0
+Dense,q274,single,sparse,0.0,0.0,0.058823529411764705,0.0
+Dense,q275,single,sparse,0.0,0.0,0.0,0.0
+Dense,q276,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q277,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Dense,q278,single,medium,0.0,0.0,0.02564102564102564,0.0
+Dense,q279,single,medium,0.0,0.0,0.05263157894736842,0.0
+Dense,q280,single,dense,1.0,1.0,1.0,1.0
+Dense,q281,single,sparse,1.0,1.0,1.0,1.0
+Dense,q282,single,medium,0.0,0.0,0.0,0.0
+Dense,q283,single,dense,1.0,1.0,1.0,1.0
+Dense,q284,single,medium,1.0,1.0,1.0,1.0
+Dense,q285,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q286,single,dense,1.0,1.0,1.0,1.0
+Dense,q287,single,medium,1.0,1.0,0.2,0.38685280723454163
+Dense,q288,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q289,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q290,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Dense,q291,single,medium,1.0,1.0,1.0,1.0
+Dense,q292,single,dense,1.0,1.0,1.0,1.0
+Dense,q293,single,sparse,1.0,1.0,1.0,1.0
+Dense,q294,single,sparse,1.0,1.0,1.0,1.0
+Dense,q295,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q296,single,dense,1.0,1.0,0.25,0.43067655807339306
+Dense,q297,single,medium,1.0,1.0,1.0,1.0
+Dense,q298,single,medium,0.0,0.0,0.0,0.0
+Dense,q299,single,dense,1.0,1.0,1.0,1.0
+Dense,q300,single,dense,1.0,1.0,1.0,1.0
+Dense,q301,single,dense,0.0,0.0,0.0,0.0
+Dense,q302,single,sparse,1.0,1.0,1.0,1.0
+Dense,q303,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q304,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q305,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q306,single,dense,1.0,1.0,1.0,1.0
+Dense,q307,single,medium,1.0,1.0,1.0,1.0
+Dense,q308,single,dense,1.0,1.0,1.0,1.0
+Dense,q309,single,sparse,1.0,1.0,1.0,1.0
+Dense,q310,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Dense,q311,single,dense,1.0,1.0,0.5,0.6309297535714575
+Dense,q312,single,medium,0.0,0.0,0.0,0.0
+Dense,q313,single,sparse,1.0,1.0,1.0,1.0
+Dense,q314,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Dense,q315,single,medium,1.0,1.0,1.0,1.0
+Dense,q316,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q317,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q318,single,medium,0.0,0.0,0.0,0.0
+Dense,q319,single,sparse,0.0,0.0,0.0,0.0
+Dense,q320,single,dense,1.0,1.0,1.0,1.0
+Dense,q321,single,medium,1.0,1.0,1.0,1.0
+Dense,q322,single,dense,1.0,1.0,1.0,1.0
+Dense,q323,single,dense,1.0,1.0,1.0,1.0
+Dense,q324,single,medium,1.0,1.0,1.0,1.0
+Dense,q325,single,medium,1.0,1.0,0.3333333333333333,0.5
+Dense,q326,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Dense,q327,single,dense,1.0,1.0,1.0,1.0
+Dense,q328,single,dense,1.0,1.0,1.0,1.0
+Dense,q329,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q330,single,medium,1.0,1.0,0.25,0.43067655807339306
+Dense,q331,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q332,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Dense,q333,single,medium,1.0,1.0,1.0,1.0
+Dense,q334,multi,dense,0.0,0.0,0.025,0.0
+Dense,q335,single,medium,1.0,1.0,1.0,1.0
+Dense,q336,single,sparse,1.0,1.0,1.0,1.0
+Dense,q337,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Dense,q338,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q339,single,medium,0.0,0.0,0.06666666666666667,0.0
+Dense,q340,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Dense,q341,single,medium,1.0,1.0,1.0,1.0
+Dense,q342,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q343,single,sparse,1.0,1.0,1.0,1.0
+Dense,q344,single,sparse,1.0,1.0,1.0,1.0
+Dense,q345,single,sparse,1.0,1.0,1.0,1.0
+Dense,q346,single,medium,1.0,1.0,1.0,1.0
+Dense,q347,single,medium,1.0,1.0,0.5,0.6309297535714575
+Dense,q348,single,sparse,1.0,1.0,1.0,1.0
+Dense,q349,multi,dense,1.0,1.0,1.0,0.9197207891481876
+Dense,q350,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Dense,q351,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+Dense,q352,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q353,single,medium,0.0,0.0,0.0,0.0
+Dense,q354,single,sparse,0.0,0.0,0.0625,0.0
+Dense,q355,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q356,single,medium,1.0,1.0,1.0,1.0
+Dense,q357,multi,medium,0.0,0.0,0.0,0.0
+Dense,q358,multi,medium,0.0,0.0,0.0,0.0
+Dense,q359,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Dense,q360,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Dense,q361,multi,dense,0.3333333333333333,0.3333333333333333,0.25,0.20210734650054757
+Dense,q362,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Dense,q363,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Dense,q364,multi,medium,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Dense,q365,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Dense,q366,multi,sparse,0.5,0.5,0.5,0.38685280723454163
+Dense,q367,multi,sparse,0.3333333333333333,0.6666666666666666,1.0,0.6364391809889587
+Dense,q368,multi,sparse,0.0,0.0,0.0,0.0
+Dense,q369,multi,sparse,0.0,0.0,0.0,0.0
+Dense,q370,multi,medium,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Dense,q371,multi,dense,1.0,1.0,0.5,0.6240505200038379
+Dense,q372,multi,sparse,0.0,0.0,0.07142857142857142,0.0
+Dense,q373,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q374,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Dense,q375,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q376,multi,medium,0.0,0.0,0.025,0.0
+Dense,q377,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Dense,q378,multi,sparse,0.0,0.0,0.021739130434782608,0.0
+Dense,q379,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q380,multi,sparse,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Dense,q381,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q382,multi,medium,0.5,0.5,0.3333333333333333,0.3065735963827292
+Dense,q383,multi,sparse,0.0,0.5,0.1111111111111111,0.18457569677956817
+Dense,q384,multi,sparse,0.0,0.0,0.0,0.0
+Dense,q385,multi,sparse,1.0,1.0,1.0,0.8503449055347546
+Dense,q386,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q387,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Dense,q388,multi,dense,0.0,0.0,0.07142857142857142,0.0
+Dense,q389,multi,dense,0.0,1.0,0.14285714285714285,0.3889580943680543
+Dense,q390,multi,sparse,0.0,0.0,0.02857142857142857,0.0
+Dense,q391,multi,sparse,0.0,0.0,0.0,0.0
+Dense,q392,multi,sparse,0.0,0.5,0.1111111111111111,0.18457569677956817
+Dense,q393,multi,medium,0.0,0.5,0.1111111111111111,0.18457569677956817
+Dense,q394,multi,medium,0.0,0.0,0.0,0.0
+Dense,q395,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Dense,q396,multi,sparse,0.0,0.0,0.04,0.0
+Dense,q397,multi,medium,0.5,1.0,1.0,0.8175295903539445
+Dense,q398,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Dense,q399,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q400,multi,medium,0.0,0.0,0.0,0.0
+Dense,q401,multi,sparse,0.0,0.0,0.027777777777777776,0.0
+Dense,q402,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q403,multi,sparse,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Dense,q404,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Dense,q405,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q406,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Dense,q407,multi,sparse,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Dense,q408,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q409,multi,medium,0.0,0.5,0.14285714285714285,0.20438239758848611
+Dense,q410,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q411,multi,sparse,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.4367467095119258
+Dense,q412,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Dense,q413,multi,medium,0.0,0.0,0.041666666666666664,0.0
+Dense,q414,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q415,multi,sparse,0.3333333333333333,0.6666666666666666,1.0,0.6364391809889587
+Dense,q416,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q417,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q418,multi,dense,0.0,0.0,0.0,0.0
+Dense,q419,multi,dense,0.0,0.0,0.034482758620689655,0.0
+Dense,q420,multi,sparse,1.0,1.0,0.5,0.6509209298071326
+Dense,q421,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q422,multi,sparse,0.0,0.0,0.025,0.0
+Dense,q423,multi,dense,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.4367467095119258
+Dense,q424,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q425,multi,dense,0.0,0.0,0.0,0.0
+Dense,q426,multi,medium,0.5,0.5,0.25,0.2640681225725909
+Dense,q427,multi,medium,1.0,1.0,1.0,1.0
+Dense,q428,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q429,multi,medium,0.0,0.5,0.14285714285714285,0.20438239758848611
+Dense,q430,multi,dense,0.0,0.0,0.08333333333333333,0.0
+Dense,q431,multi,dense,0.0,0.5,0.1,0.17723928678404774
+Dense,q432,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q433,multi,dense,0.0,0.0,0.05,0.0
+Dense,q434,multi,dense,0.3333333333333333,0.6666666666666666,1.0,0.6257049680303419
+Dense,q435,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Dense,q436,multi,sparse,0.0,0.0,0.03571428571428571,0.0
+Dense,q437,multi,sparse,0.0,0.0,0.08333333333333333,0.0
+Dense,q438,multi,medium,0.0,0.0,0.07692307692307693,0.0
+Dense,q439,multi,sparse,0.0,0.0,0.025,0.0
+Dense,q440,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q441,multi,dense,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Dense,q442,multi,medium,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Dense,q443,multi,sparse,0.0,0.0,0.02564102564102564,0.0
+Dense,q444,multi,medium,0.0,0.0,0.024390243902439025,0.0
+Dense,q445,multi,sparse,0.0,0.0,0.0,0.0
+Dense,q446,multi,dense,1.0,1.0,0.25,0.5012658353418871
+Dense,q447,multi,sparse,0.3333333333333333,0.6666666666666666,1.0,0.6257049680303419
+Dense,q449,multi,sparse,0.5,1.0,1.0,0.7903864795495061
+Dense,q450,multi,sparse,0.0,0.0,0.047619047619047616,0.0
+Dense,q451,multi,medium,0.0,0.0,0.07142857142857142,0.0
+Dense,q452,multi,medium,0.0,0.0,0.0,0.0
+Dense,q453,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Dense,q454,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q455,multi,medium,0.0,0.0,0.0,0.0
+Dense,q456,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Dense,q457,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Dense,q459,multi,medium,0.0,0.0,0.0,0.0
+Dense,q460,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid,q000,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q001,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q002,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q003,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q004,single,dense,0.0,0.0,0.03333333333333333,0.0
+Hybrid,q005,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q006,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q007,single,sparse,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q008,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q009,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q010,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q011,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q012,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q013,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q014,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q015,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q016,single,dense,0.0,0.0,0.05263157894736842,0.0
+Hybrid,q017,single,dense,0.0,0.0,0.02631578947368421,0.0
+Hybrid,q018,single,dense,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q019,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q020,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Hybrid,q021,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q022,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q023,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q024,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q025,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q026,single,sparse,0.0,0.0,0.02702702702702703,0.0
+Hybrid,q027,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q028,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q029,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q030,single,dense,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q031,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q032,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q033,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q034,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q035,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q036,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q037,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q038,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q039,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q040,single,sparse,0.0,0.0,0.05555555555555555,0.0
+Hybrid,q041,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q042,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q043,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q044,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q045,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q046,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q047,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q048,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q049,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q050,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q051,single,sparse,0.0,0.0,0.047619047619047616,0.0
+Hybrid,q052,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q053,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q054,single,medium,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q055,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q056,single,dense,1.0,1.0,0.2,0.38685280723454163
+Hybrid,q057,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q058,single,dense,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q059,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q060,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q061,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q062,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q063,single,dense,0.0,0.0,0.03571428571428571,0.0
+Hybrid,q064,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q065,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q066,single,dense,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q067,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q068,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q069,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q070,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q071,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q072,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q073,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q074,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q075,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q076,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q077,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q078,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q079,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q080,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q081,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q082,single,dense,0.0,0.0,0.07142857142857142,0.0
+Hybrid,q083,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q084,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q085,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q086,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q087,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q088,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q089,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Hybrid,q090,single,dense,0.0,0.0,0.038461538461538464,0.0
+Hybrid,q091,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q092,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q093,single,medium,0.0,0.0,0.029411764705882353,0.0
+Hybrid,q094,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q095,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q096,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q097,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q098,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q099,single,medium,0.0,1.0,0.1,0.2890648263178879
+Hybrid,q100,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q101,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q102,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q103,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q104,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q105,single,medium,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q106,single,medium,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q107,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q108,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q109,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q110,single,sparse,0.0,0.0,0.02702702702702703,0.0
+Hybrid,q111,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q112,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q113,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q114,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q115,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q116,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Hybrid,q117,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q118,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q119,single,dense,0.0,0.0,0.06666666666666667,0.0
+Hybrid,q120,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q121,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q122,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q123,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q124,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q125,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q126,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q127,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q128,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q129,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q130,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q131,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q132,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q133,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q134,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q135,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q136,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q137,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q138,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q139,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q140,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q141,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q142,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q143,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q144,single,medium,0.0,0.0,0.029411764705882353,0.0
+Hybrid,q145,single,sparse,0.0,0.0,0.05263157894736842,0.0
+Hybrid,q146,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q147,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q148,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q149,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q150,single,medium,0.0,0.0,0.06666666666666667,0.0
+Hybrid,q151,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q152,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q153,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q154,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q155,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q156,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q157,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q158,single,medium,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid,q159,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q160,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q161,single,medium,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q162,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q163,single,medium,0.0,0.0,0.03125,0.0
+Hybrid,q164,single,medium,0.0,0.0,0.023255813953488372,0.0
+Hybrid,q165,single,sparse,0.0,0.0,0.023255813953488372,0.0
+Hybrid,q166,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q167,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q168,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q169,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q170,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q171,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q172,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q173,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q174,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q175,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q176,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q177,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q178,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q179,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q180,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q181,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q182,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q183,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q184,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q185,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q186,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q187,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q188,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q189,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q190,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q191,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q192,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q193,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q194,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q195,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q196,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q197,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q198,single,medium,1.0,1.0,0.2,0.38685280723454163
+Hybrid,q199,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q200,single,medium,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid,q201,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q202,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q203,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q204,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q205,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q206,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Hybrid,q207,single,dense,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q208,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q209,single,dense,0.0,0.0,0.02564102564102564,0.0
+Hybrid,q210,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q211,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q212,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q213,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q214,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q215,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q216,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q217,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q218,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q219,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q220,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q221,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q222,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q223,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q224,single,medium,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q225,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q226,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q227,single,dense,0.0,0.0,0.029411764705882353,0.0
+Hybrid,q228,single,sparse,0.0,0.0,0.025,0.0
+Hybrid,q229,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q230,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q231,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q232,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q233,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q234,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q235,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q236,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q237,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q238,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q239,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q240,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q241,single,dense,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid,q242,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q243,single,dense,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q244,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q245,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q246,single,dense,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid,q247,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q248,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q249,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q250,single,dense,0.0,0.0,0.047619047619047616,0.0
+Hybrid,q251,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q252,single,medium,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q253,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q254,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q255,single,dense,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q256,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q257,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q258,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q259,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q260,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q261,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q262,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q263,single,medium,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q264,single,dense,0.0,0.0,0.0,0.0
+Hybrid,q265,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q266,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q267,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q268,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q269,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q270,single,dense,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q271,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q272,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q273,single,dense,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q274,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Hybrid,q275,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q276,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q277,single,sparse,0.0,0.0,0.06666666666666667,0.0
+Hybrid,q278,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q279,single,medium,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q280,single,dense,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q281,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q282,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q283,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q284,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q285,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q286,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q287,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q288,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q289,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q290,single,sparse,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q291,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q292,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q293,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q294,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q295,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Hybrid,q296,single,dense,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid,q297,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q298,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid,q299,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q300,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q301,single,dense,0.0,0.0,0.023809523809523808,0.0
+Hybrid,q302,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q303,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q304,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q305,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q306,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q307,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q308,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q309,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q310,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q311,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q312,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q313,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q314,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid,q315,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q316,single,medium,0.0,0.0,0.09090909090909091,0.0
+Hybrid,q317,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q318,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q319,single,sparse,0.0,0.0,0.0,0.0
+Hybrid,q320,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q321,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q322,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q323,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q324,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q325,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q326,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q327,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q328,single,dense,1.0,1.0,1.0,1.0
+Hybrid,q329,single,medium,0.0,1.0,0.125,0.31546487678572877
+Hybrid,q330,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q331,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q332,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q333,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q334,multi,dense,0.0,0.0,0.022222222222222223,0.0
+Hybrid,q335,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q336,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q337,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q338,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q339,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q340,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid,q341,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q342,multi,dense,0.0,0.0,0.07692307692307693,0.0
+Hybrid,q343,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q344,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid,q345,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q346,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q347,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid,q348,single,sparse,1.0,1.0,1.0,1.0
+Hybrid,q349,multi,dense,1.0,1.0,1.0,0.9197207891481876
+Hybrid,q350,single,sparse,0.0,0.0,0.07692307692307693,0.0
+Hybrid,q351,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+Hybrid,q352,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q353,single,medium,0.0,0.0,0.0,0.0
+Hybrid,q354,single,sparse,0.0,0.0,0.034482758620689655,0.0
+Hybrid,q355,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q356,single,medium,1.0,1.0,1.0,1.0
+Hybrid,q357,multi,medium,0.0,0.0,0.04,0.0
+Hybrid,q358,multi,medium,0.0,0.5,0.125,0.19342640361727081
+Hybrid,q359,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid,q360,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Hybrid,q361,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q362,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q363,multi,medium,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Hybrid,q364,multi,medium,0.3333333333333333,0.6666666666666666,1.0,0.617319681505689
+Hybrid,q365,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q366,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q367,multi,sparse,0.3333333333333333,0.3333333333333333,0.25,0.20210734650054757
+Hybrid,q368,multi,sparse,0.0,0.0,0.047619047619047616,0.0
+Hybrid,q369,multi,sparse,0.0,0.5,0.1,0.17723928678404774
+Hybrid,q370,multi,medium,0.3333333333333333,0.6666666666666666,0.5,0.4632423659320675
+Hybrid,q371,multi,dense,1.0,1.0,0.5,0.6934264036172708
+Hybrid,q372,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q373,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q374,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q375,multi,dense,0.5,1.0,1.0,0.7977228895450266
+Hybrid,q376,multi,medium,0.5,0.5,0.5,0.38685280723454163
+Hybrid,q377,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q378,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid,q379,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid,q380,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q381,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q382,multi,medium,0.5,0.5,0.5,0.38685280723454163
+Hybrid,q383,multi,sparse,0.5,1.0,1.0,0.7903864795495061
+Hybrid,q384,multi,sparse,0.0,0.0,0.03125,0.0
+Hybrid,q385,multi,sparse,0.5,1.0,1.0,0.8175295903539445
+Hybrid,q386,multi,sparse,0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+Hybrid,q387,multi,sparse,0.0,0.0,0.09090909090909091,0.0
+Hybrid,q388,multi,dense,0.0,0.0,0.07692307692307693,0.0
+Hybrid,q389,multi,dense,1.0,1.0,0.3333333333333333,0.5706417189553201
+Hybrid,q390,multi,sparse,0.0,0.0,0.047619047619047616,0.0
+Hybrid,q391,multi,sparse,0.0,0.0,0.09090909090909091,0.0
+Hybrid,q392,multi,sparse,0.5,0.5,0.5,0.38685280723454163
+Hybrid,q393,multi,medium,1.0,1.0,1.0,0.9197207891481876
+Hybrid,q394,multi,medium,0.0,0.0,0.03125,0.0
+Hybrid,q395,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q396,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid,q397,multi,medium,1.0,1.0,1.0,0.8503449055347546
+Hybrid,q398,multi,medium,0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+Hybrid,q399,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q400,multi,medium,0.0,0.0,0.09090909090909091,0.0
+Hybrid,q401,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid,q402,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.6713860725233041
+Hybrid,q403,multi,sparse,0.0,0.0,0.0625,0.0
+Hybrid,q404,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q405,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q406,multi,dense,0.5,1.0,1.0,0.8175295903539445
+Hybrid,q407,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q408,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid,q409,multi,medium,0.5,0.5,0.25,0.2640681225725909
+Hybrid,q410,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q411,multi,sparse,0.3333333333333333,0.3333333333333333,0.25,0.20210734650054757
+Hybrid,q412,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q413,multi,medium,0.5,0.5,0.5,0.38685280723454163
+Hybrid,q414,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q415,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q416,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q417,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q418,multi,dense,0.0,0.0,0.0,0.0
+Hybrid,q419,multi,dense,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Hybrid,q420,multi,sparse,1.0,1.0,1.0,0.9197207891481876
+Hybrid,q421,multi,dense,0.6666666666666666,1.0,1.0,0.8072467605676945
+Hybrid,q422,multi,sparse,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Hybrid,q423,multi,dense,0.6666666666666666,0.6666666666666666,0.5,0.4776237035032179
+Hybrid,q424,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q425,multi,dense,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Hybrid,q426,multi,medium,1.0,1.0,1.0,0.8503449055347546
+Hybrid,q427,multi,medium,1.0,1.0,1.0,0.8503449055347546
+Hybrid,q428,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid,q429,multi,medium,1.0,1.0,1.0,0.8503449055347546
+Hybrid,q430,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+Hybrid,q431,multi,dense,0.5,1.0,0.5,0.6052602440527057
+Hybrid,q432,multi,dense,0.5,1.0,1.0,0.7977228895450266
+Hybrid,q433,multi,dense,0.0,0.3333333333333333,0.125,0.1480409554829326
+Hybrid,q434,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+Hybrid,q435,multi,dense,1.0,1.0,0.3333333333333333,0.5706417189553201
+Hybrid,q436,multi,sparse,0.0,0.5,0.125,0.19342640361727081
+Hybrid,q437,multi,sparse,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Hybrid,q438,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid,q439,multi,sparse,0.0,0.3333333333333333,0.1111111111111111,0.14126697285982898
+Hybrid,q440,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q441,multi,dense,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Hybrid,q442,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q443,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid,q444,multi,medium,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Hybrid,q445,multi,sparse,0.0,0.3333333333333333,0.125,0.1480409554829326
+Hybrid,q446,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Hybrid,q447,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q449,multi,sparse,1.0,1.0,1.0,0.9197207891481876
+Hybrid,q450,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid,q451,multi,medium,0.0,0.3333333333333333,0.125,0.1480409554829326
+Hybrid,q452,multi,medium,0.0,0.0,0.0,0.0
+Hybrid,q453,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q454,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q455,multi,medium,0.0,0.0,0.08333333333333333,0.0
+Hybrid,q456,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid,q457,multi,medium,1.0,1.0,1.0,1.0
+Hybrid,q459,multi,medium,0.0,0.0,0.07692307692307693,0.0
+Hybrid,q460,multi,sparse,0.0,0.0,0.09090909090909091,0.0
+Hybrid + rerank,q000,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q001,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q002,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q003,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q004,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q005,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q006,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q007,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q008,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q009,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q010,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q011,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q012,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q013,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q014,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q015,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q016,single,dense,0.0,0.0,0.058823529411764705,0.0
+Hybrid + rerank,q017,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q018,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q019,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q020,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q021,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q022,single,medium,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid + rerank,q023,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q024,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q025,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q026,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q027,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q028,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q029,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q030,single,dense,0.0,0.0,0.09090909090909091,0.0
+Hybrid + rerank,q031,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q032,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q033,single,sparse,0.0,0.0,0.058823529411764705,0.0
+Hybrid + rerank,q034,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q035,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q036,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q037,single,medium,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q038,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q039,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q040,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q041,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid + rerank,q042,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q043,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q044,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid + rerank,q045,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q046,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q047,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q048,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q049,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q050,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q051,single,sparse,0.0,0.0,0.04,0.0
+Hybrid + rerank,q052,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q053,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q054,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q055,single,dense,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q056,single,dense,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid + rerank,q057,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q058,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q059,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q060,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q061,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q062,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q063,single,dense,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q064,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q065,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q066,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q067,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q068,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q069,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q070,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q071,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q072,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q073,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q074,single,medium,0.0,0.0,0.08333333333333333,0.0
+Hybrid + rerank,q075,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q076,single,sparse,1.0,1.0,0.2,0.38685280723454163
+Hybrid + rerank,q077,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q078,single,medium,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid + rerank,q079,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q080,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q081,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q082,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q083,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q084,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q085,single,medium,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid + rerank,q086,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q087,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q088,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q089,single,sparse,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid + rerank,q090,single,dense,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q091,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q092,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q093,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q094,single,medium,0.0,0.0,0.09090909090909091,0.0
+Hybrid + rerank,q095,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q096,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q097,single,dense,0.0,0.0,0.06666666666666667,0.0
+Hybrid + rerank,q098,single,dense,1.0,1.0,0.2,0.38685280723454163
+Hybrid + rerank,q099,single,medium,0.0,0.0,0.07142857142857142,0.0
+Hybrid + rerank,q100,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q101,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q102,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q103,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q104,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q105,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q106,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q107,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q108,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q109,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q110,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q111,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q112,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q113,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q114,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q115,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q116,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q117,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q118,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q119,single,dense,0.0,0.0,0.047619047619047616,0.0
+Hybrid + rerank,q120,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q121,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q122,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q123,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q124,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q125,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q126,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q127,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q128,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q129,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q130,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q131,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q132,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q133,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q134,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q135,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q136,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q137,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q138,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q139,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q140,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q141,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q142,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q143,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q144,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q145,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q146,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q147,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q148,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q149,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q150,single,medium,1.0,1.0,0.2,0.38685280723454163
+Hybrid + rerank,q151,single,medium,0.0,0.0,0.07142857142857142,0.0
+Hybrid + rerank,q152,single,sparse,0.0,0.0,0.038461538461538464,0.0
+Hybrid + rerank,q153,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q154,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q155,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q156,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q157,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q158,single,medium,0.0,1.0,0.1,0.2890648263178879
+Hybrid + rerank,q159,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q160,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q161,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q162,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q163,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q164,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q165,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q166,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid + rerank,q167,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q168,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q169,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q170,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q171,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q172,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q173,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q174,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q175,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q176,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q177,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q178,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q179,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q180,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q181,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q182,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q183,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q184,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid + rerank,q185,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q186,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q187,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q188,single,dense,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid + rerank,q189,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q190,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q191,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q192,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q193,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q194,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q195,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q196,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q197,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q198,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q199,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q200,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q201,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q202,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q203,single,sparse,0.0,1.0,0.1111111111111111,0.3010299956639812
+Hybrid + rerank,q204,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q205,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q206,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q207,single,dense,1.0,1.0,0.2,0.38685280723454163
+Hybrid + rerank,q208,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q209,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q210,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q211,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q212,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q213,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q214,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q215,single,sparse,0.0,0.0,0.07692307692307693,0.0
+Hybrid + rerank,q216,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q217,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q218,single,medium,1.0,1.0,0.2,0.38685280723454163
+Hybrid + rerank,q219,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q220,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q221,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q222,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q223,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q224,single,medium,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q225,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q226,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q227,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q228,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q229,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q230,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q231,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q232,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q233,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q234,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q235,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q236,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q237,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q238,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q239,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q240,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q241,single,dense,0.0,0.0,0.09090909090909091,0.0
+Hybrid + rerank,q242,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q243,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q244,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q245,single,sparse,0.0,0.0,0.07692307692307693,0.0
+Hybrid + rerank,q246,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q247,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q248,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q249,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q250,single,dense,0.0,0.0,0.07692307692307693,0.0
+Hybrid + rerank,q251,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q252,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q253,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q254,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q255,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q256,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q257,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q258,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q259,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q260,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q261,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q262,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q263,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q264,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q265,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q266,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q267,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q268,single,sparse,0.0,0.0,0.05263157894736842,0.0
+Hybrid + rerank,q269,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q270,single,dense,0.0,0.0,0.07692307692307693,0.0
+Hybrid + rerank,q271,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid + rerank,q272,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q273,single,dense,1.0,1.0,0.2,0.38685280723454163
+Hybrid + rerank,q274,single,sparse,0.0,1.0,0.125,0.31546487678572877
+Hybrid + rerank,q275,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q276,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q277,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q278,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q279,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q280,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q281,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q282,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q283,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q284,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q285,single,dense,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q286,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q287,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q288,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q289,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q290,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q291,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q292,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q293,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q294,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q295,single,sparse,0.0,0.0,0.08333333333333333,0.0
+Hybrid + rerank,q296,single,dense,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid + rerank,q297,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q298,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q299,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q300,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q301,single,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q302,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q303,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid + rerank,q304,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q305,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q306,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q307,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q308,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q309,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q310,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q311,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q312,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q313,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q314,single,sparse,0.0,1.0,0.14285714285714285,0.3333333333333333
+Hybrid + rerank,q315,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q316,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q317,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q318,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q319,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q320,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q321,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q322,single,dense,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q323,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q324,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q325,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q326,single,sparse,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q327,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q328,single,dense,1.0,1.0,1.0,1.0
+Hybrid + rerank,q329,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q330,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q331,single,medium,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q332,single,sparse,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q333,single,medium,1.0,1.0,0.25,0.43067655807339306
+Hybrid + rerank,q334,multi,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q335,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q336,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q337,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q338,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q339,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q340,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q341,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q342,multi,dense,0.5,0.5,0.25,0.2640681225725909
+Hybrid + rerank,q343,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q344,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q345,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q346,single,medium,0.0,1.0,0.16666666666666666,0.3562071871080222
+Hybrid + rerank,q347,single,medium,1.0,1.0,0.5,0.6309297535714575
+Hybrid + rerank,q348,single,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q349,multi,dense,1.0,1.0,0.25,0.5012658353418871
+Hybrid + rerank,q350,single,sparse,0.0,1.0,0.1,0.2890648263178879
+Hybrid + rerank,q351,multi,dense,0.3333333333333333,0.6666666666666666,1.0,0.6364391809889587
+Hybrid + rerank,q352,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q353,single,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q354,single,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q355,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q356,single,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q357,multi,medium,0.0,0.3333333333333333,0.125,0.1480409554829326
+Hybrid + rerank,q358,multi,medium,0.5,0.5,0.5,0.38685280723454163
+Hybrid + rerank,q359,single,sparse,1.0,1.0,0.3333333333333333,0.5
+Hybrid + rerank,q360,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q361,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid + rerank,q362,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q363,multi,medium,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid + rerank,q364,multi,medium,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid + rerank,q365,multi,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q366,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q367,multi,sparse,0.3333333333333333,0.6666666666666666,1.0,0.6257049680303419
+Hybrid + rerank,q368,multi,sparse,0.0,0.0,0.0625,0.0
+Hybrid + rerank,q369,multi,sparse,0.0,0.5,0.14285714285714285,0.20438239758848611
+Hybrid + rerank,q370,multi,medium,0.6666666666666666,0.6666666666666666,0.5,0.49818925746641285
+Hybrid + rerank,q371,multi,dense,1.0,1.0,1.0,0.9197207891481876
+Hybrid + rerank,q372,multi,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q373,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q374,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q375,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Hybrid + rerank,q376,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q377,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q378,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q379,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q380,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q381,multi,sparse,0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+Hybrid + rerank,q382,multi,medium,0.0,0.5,0.125,0.19342640361727081
+Hybrid + rerank,q383,multi,sparse,0.5,1.0,0.3333333333333333,0.5249810332008933
+Hybrid + rerank,q384,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q385,multi,sparse,1.0,1.0,1.0,0.9197207891481876
+Hybrid + rerank,q386,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q387,multi,sparse,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Hybrid + rerank,q388,multi,dense,0.0,0.0,0.0625,0.0
+Hybrid + rerank,q389,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q390,multi,sparse,0.0,0.0,0.08333333333333333,0.0
+Hybrid + rerank,q391,multi,sparse,0.0,0.0,0.037037037037037035,0.0
+Hybrid + rerank,q392,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q393,multi,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q394,multi,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q395,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q396,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid + rerank,q397,multi,medium,0.5,0.5,0.5,0.38685280723454163
+Hybrid + rerank,q398,multi,medium,0.3333333333333333,0.6666666666666666,1.0,0.617319681505689
+Hybrid + rerank,q399,multi,dense,0.6666666666666666,0.6666666666666666,1.0,0.6713860725233041
+Hybrid + rerank,q400,multi,medium,0.0,0.0,0.058823529411764705,0.0
+Hybrid + rerank,q401,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q402,multi,dense,0.3333333333333333,0.6666666666666666,1.0,0.617319681505689
+Hybrid + rerank,q403,multi,sparse,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.23463936301137822
+Hybrid + rerank,q404,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q405,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q406,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q407,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q408,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q409,multi,medium,0.5,0.5,0.3333333333333333,0.3065735963827292
+Hybrid + rerank,q410,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q411,multi,sparse,0.0,0.0,0.07692307692307693,0.0
+Hybrid + rerank,q412,multi,sparse,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q413,multi,medium,0.0,0.0,0.09090909090909091,0.0
+Hybrid + rerank,q414,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Hybrid + rerank,q415,multi,sparse,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid + rerank,q416,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q417,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q418,multi,dense,0.0,0.0,0.0,0.0
+Hybrid + rerank,q419,multi,dense,0.0,0.0,0.06666666666666667,0.0
+Hybrid + rerank,q420,multi,sparse,1.0,1.0,1.0,1.0
+Hybrid + rerank,q421,multi,dense,0.6666666666666666,1.0,1.0,0.7864724919925569
+Hybrid + rerank,q422,multi,sparse,0.0,0.3333333333333333,0.125,0.1480409554829326
+Hybrid + rerank,q423,multi,dense,0.3333333333333333,0.6666666666666666,1.0,0.6105456988825855
+Hybrid + rerank,q424,multi,dense,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q425,multi,dense,0.0,0.0,0.03571428571428571,0.0
+Hybrid + rerank,q426,multi,medium,0.0,0.5,0.14285714285714285,0.20438239758848611
+Hybrid + rerank,q427,multi,medium,0.5,0.5,1.0,0.6131471927654584
+Hybrid + rerank,q428,multi,dense,0.5,0.5,0.25,0.2640681225725909
+Hybrid + rerank,q429,multi,medium,1.0,1.0,1.0,1.0
+Hybrid + rerank,q430,multi,dense,0.6666666666666666,1.0,1.0,0.8072467605676945
+Hybrid + rerank,q431,multi,dense,1.0,1.0,1.0,0.8503449055347546
+Hybrid + rerank,q432,multi,dense,0.5,1.0,1.0,0.8065735963827293
+Hybrid + rerank,q433,multi,dense,0.0,0.3333333333333333,0.1,0.13565197343244778
+Hybrid + rerank,q434,multi,dense,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q435,multi,dense,1.0,1.0,1.0,0.8772153153380493
+Hybrid + rerank,q436,multi,sparse,0.5,0.5,0.3333333333333333,0.3065735963827292
+Hybrid + rerank,q437,multi,sparse,0.0,0.0,0.05,0.0
+Hybrid + rerank,q438,multi,medium,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid + rerank,q439,multi,sparse,0.3333333333333333,0.3333333333333333,0.25,0.20210734650054757
+Hybrid + rerank,q440,multi,dense,0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+Hybrid + rerank,q441,multi,dense,0.0,0.3333333333333333,0.16666666666666666,0.16716045496620227
+Hybrid + rerank,q442,multi,medium,0.6666666666666666,0.6666666666666666,1.0,0.6508205185601091
+Hybrid + rerank,q443,multi,sparse,0.0,0.0,0.0,0.0
+Hybrid + rerank,q444,multi,medium,0.3333333333333333,0.3333333333333333,0.2,0.18154179253735267
+Hybrid + rerank,q445,multi,sparse,0.3333333333333333,0.6666666666666666,1.0,0.6105456988825855
+Hybrid + rerank,q446,multi,dense,0.5,0.5,0.5,0.38685280723454163
+Hybrid + rerank,q447,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q449,multi,sparse,1.0,1.0,1.0,0.8503449055347546
+Hybrid + rerank,q450,multi,sparse,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q451,multi,medium,0.0,0.0,0.08333333333333333,0.0
+Hybrid + rerank,q452,multi,medium,0.0,0.0,0.0,0.0
+Hybrid + rerank,q453,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q454,multi,medium,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+Hybrid + rerank,q455,multi,medium,0.0,0.3333333333333333,0.14285714285714285,0.15642624200758548
+Hybrid + rerank,q456,multi,medium,0.6666666666666666,0.6666666666666666,0.5,0.5307212739772434
+Hybrid + rerank,q457,multi,medium,1.0,1.0,0.25,0.5012658353418871
+Hybrid + rerank,q459,multi,medium,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.4367467095119258
+Hybrid + rerank,q460,multi,sparse,0.0,0.6666666666666666,0.14285714285714285,0.29769321486741446
